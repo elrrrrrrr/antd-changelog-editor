@@ -8,10 +8,15 @@ jobs:
       - name: checkout
         uses: actions/checkout@master
 
+      - name: setup utoo
+        uses: utooland/setup-utoo@v1
+
+      - name: setup utoo
+        uses: utooland/setup-utoo@v1
       - name: install
-        run: yarn
+        run: ut install
 
       - name: test
-        run: yarn test -- --coverage
+        run: ut test -- --coverage
       - name: Generate coverage
         run: bash <(curl -s https://codecov.io/bash)
